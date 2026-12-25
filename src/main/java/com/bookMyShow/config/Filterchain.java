@@ -54,7 +54,8 @@ public class Filterchain {
 	    configuration.setAllowedOriginPatterns(List.of(
 	        "http://localhost:5173",
 	        "http://localhost:5172",
-	        "https://*.vercel.app"
+	        "https://*.vercel.app",
+	        "https://budhireddymohan.github.io"
 	    ));
 
 	    configuration.setAllowedMethods(
